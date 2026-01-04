@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>barretta</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="snow-container" class="snow-container"></div>
+    <nav id="navbar">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit;">
+            barretta<span class="highlight"></span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li>
+                <button id="snow-toggle" class="snow-toggle-btn" aria-label="Toggle Snow">
+                    <i class="ri-snowy-line"></i>
+                </button>
+                <a href="projects.html" data-i18n="nav_about">Hakkımda</a>
+            </li>
+            <li><a href="#" id="lang-toggle" class="lang-btn">TR | EN</a></li>
+            <li><a href="https://github.com/barrettaf92" target="_blank" aria-label="GitHub">
+                <i class="ri-github-fill"></i>
+            </a></li>
+            <li><a href="https://discord.gg/hawksrp" target="_blank" aria-label="Discord">
+                <i class="ri-discord-fill"></i>
+            </a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <p class="greeting">
+                    <span data-i18n="hero_greeting">Selam, ben</span> 
+                    <span class="name-highlight">barretta</span>
+                </p>
+                <h1 class="headline">
+                    <span data-i18n="hero_headline">Siber Güvenlik & Yazılım Geliştirme</span><br>
+                    <span class="typing-text"></span>
+                </h1>
+                <div class="cta-buttons">
+                    <a href="#about" class="btn primary">
+                        <span data-i18n="cta_whatido">Neler Yapıyorum?</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="discord-card" id="discord-card">
+                    <div class="discord-header">
+                        <div class="discord-banner"></div>
+                        <div class="discord-avatar-wrapper">
+                            <img src="https://cdn.discordapp.com/embed/avatars/0.png" alt="Avatar" id="discord-avatar" class="discord-avatar">
+                            <div class="discord-status-indicator" id="discord-status"></div>
+                        </div>
+                    </div>
+                    <div class="discord-body">
+                        <h3 id="discord-username" data-i18n="discord_loading">Yükleniyor...</h3>
+                        <p id="discord-discriminator">#0000</p>
+                        <div class="discord-activity" id="discord-activity">
+                            <p data-i18n="discord_idle">Şu an bir şey yapmıyor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title" data-i18n="skills_title">Yetenekler & Araçlar</h2>
+            <div class="skills-grid">
+                <div class="skill-card"><i class="ri-palette-line"></i><span>UI/UX</span></div>
+                <div class="skill-card"><i class="ri-database-2-line"></i><span>MySQL</span></div>
+                <div class="skill-card"><i class="ri-css3-fill"></i><span>CSS</span></div>
+                <div class="skill-card"><i class="ri-javascript-fill"></i><span>JavaScript</span></div>
+                <div class="skill-card"><i class="ri-moon-fill"></i><span>LUA</span></div>
+                <div class="skill-card"><i class="ri-html5-fill"></i><span>HTML</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer_rights">&copy; 2025 Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
