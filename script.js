@@ -16,7 +16,7 @@ if (navbar) {
 
 const words = [
     "discord.gg/hawksrp",
-    "discord.gg/ozsunucum",
+    "discord.gg/onlycore",
     "github.com/barrettaf92"
 ];
 let i = 0;
@@ -247,8 +247,8 @@ const translations = {
         contrib_urpv_desc: "FiveM sunucusu için sistem geliştirme, altyapı optimizasyonu ve oyun modlarının entegrasyonu.",
         contrib_hawksrp_title: "HawksRP",
         contrib_hawksrp_desc: "FiveM sunucusu için sistem geliştirme, altyapı optimizasyonu ve oyun modlarının entegrasyonu.",
-        contrib_aty_title: "ozsunucum.net",
-        contrib_aty_desc: "Hosting hizmetleri sağlayan özsunucum.net'in CSS tasarımı ve JavaScript entegrasyonu."
+        contrib_aty_title: "onlycore.net",
+        contrib_aty_desc: "Hosting hizmetleri sağlayan onlycore.net'in CSS tasarımı ve JavaScript entegrasyonu."
     },
     en: {
         nav_home: "Home",
@@ -276,8 +276,8 @@ const translations = {
         contrib_urpv_desc: "System development, infrastructure optimization, and game mode integration for a FiveM server.",
         contrib_hawksrp_title: "HawksRP",
         contrib_hawksrp_desc: "System development, infrastructure optimization, and game mode integration for a FiveM server.",
-        contrib_aty_title: "ozsunucum.net",
-        contrib_aty_desc: "CSS design and JavaScript integration for ozsunucum.net hosting services."
+        contrib_aty_title: "onlycore.net",
+        contrib_aty_desc: "CSS design and JavaScript integration for onlycore.net hosting services."
     }
 };
 
